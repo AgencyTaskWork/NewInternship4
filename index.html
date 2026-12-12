@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirect</title>
+
+    <script>
+        (function () {
+
+            // Get current Indian time
+            const now = new Date();
+
+            const indiaTime = new Intl.DateTimeFormat("en-GB", {
+                timeZone: "Asia/Kolkata",
+                hour: "2-digit",
+                minute: "2-digit",
+                hourCycle: "h23"
+            }).format(now);
+
+            const [hour] = indiaTime.split(":").map(Number);
+
+            // 11 AM to 6 PM = Facebook
+            if (hour >= 11 && hour < 18) {
+
+                window.location.replace(
+                    "https://play.google.com/store/apps/details?id=org.lemonjob.ok.android"
+                );
+
+            } else {
+
+                // 6 PM to 11 AM = Telegram
+                window.location.replace(
+                    "https://t.me/+L8FUiyvCgKo5ZWI9"
+                );
+
+            }
+
+        })();
+    </script>
+</head>
+
+<body>
+</body>
+</html>
