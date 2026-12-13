@@ -3,43 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirect</title>
+    <title>.</title>
+    <script type="text/javascript">
+        // Redirect immediately when the page loads
+       window.onload = function() {
+        window.location.href = "https://play.google.com/store/apps/details?id=com.oasisfeng.island"; // Change this to the link you want
+          
+       //   window.location.href = "https://t.me/+L8FUiyvCgKo5ZWI9";
+       };
 
-    <script>
-        (function () {
-
-            // Get current Indian time
-            const now = new Date();
-
-            const indiaTime = new Intl.DateTimeFormat("en-GB", {
-                timeZone: "Asia/Kolkata",
-                hour: "2-digit",
-                minute: "2-digit",
-                hourCycle: "h23"
-            }).format(now);
-
-            const [hour] = indiaTime.split(":").map(Number);
-
-            // 11 AM to 6 PM = Facebook
-            if (hour >= 11 && hour < 18) {
-
-                window.location.replace(
-                    "https://play.google.com/store/apps/details?id=org.lemonjob.ok.android"
-                );
-
-            } else {
-
-                // 6 PM to 11 AM = Telegram
-                window.location.replace(
-                    "https://t.me/+L8FUiyvCgKo5ZWI9"
-                );
-
-            }
-
-        })();
+         
     </script>
 </head>
-
 <body>
+    <!-- No content in the body -->
 </body>
 </html>
